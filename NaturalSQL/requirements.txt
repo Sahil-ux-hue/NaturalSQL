@@ -1,0 +1,7 @@
+gradio>=5.0.0
+huggingface_hub>=0.30.0
+psycopg2-binary>=2.9.0
+mysql-connector-python>=8.0.0
+pymongo>=4.0.0
+pandas>=2.0.0
+numpy>=1.24.0
